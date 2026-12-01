@@ -1,6 +1,6 @@
 ## # Hi, I'm Muhammad Idrees 👋
 
-### Data Analyst | SQL | Power BI | Excel | Python
+### Data Analyst  | Data Engineer | | SQL | Power BI | Excel | Python
 
 I'm a Computer Science graduate focused on Data Analytics and Data Engineering. I enjoy transforming raw data into meaningful insights and building interactive dashboards.
 
